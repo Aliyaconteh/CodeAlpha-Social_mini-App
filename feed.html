@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feed - SocialHub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body class="app-page">
+  <nav class="navbar">
+    <div class="nav-content">
+      <div class="nav-logo">SocialHub</div>
+      <div class="nav-icons">
+        <span class="material-icons nav-icon active" onclick="location.href='feed.html'">home</span>
+        <span class="material-icons nav-icon" onclick="location.href='messages.html'">message</span>
+        <span class="material-icons nav-icon" id="openPostModal">add_box</span>
+        <span class="material-icons nav-icon" onclick="location.href='users.html'">people</span>
+        <span class="material-icons nav-icon" onclick="location.href='profile.html'">account_circle</span>
+        <span class="material-icons nav-icon" id="logoutBtn">logout</span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="main-layout">
+    <div class="feed-container" id="feedPosts"></div>
+  </div>
+
+  <div id="postModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        Create new post
+        <span class="close-modal" id="closePostModal">&times;</span>
+      </div>
+      <div class="modal-body">
+        <div class="drop-zone" id="dropZone">
+          <span class="material-icons" style="font-size:44px; color:#36435d;">perm_media</span>
+          <p>Drag photos and videos here</p>
+          <input type="file" id="fileInput" accept="image/*,video/*" style="display:none;">
+          <button type="button" class="btn" onclick="document.getElementById('fileInput').click()">Select from computer</button>
+        </div>
+        <div id="previewContainer" class="preview-container" style="display:none;">
+          <img id="imagePreview" class="preview-image" alt="Preview">
+        </div>
+        <textarea id="postCaption" rows="3" placeholder="Write a caption..."></textarea>
+        <button class="btn" id="submitPost">Share</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/feed.js"></script>
+</body>
+
+</html>

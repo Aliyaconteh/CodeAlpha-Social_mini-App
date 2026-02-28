@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover People - SocialHub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body class="app-page">
+  <nav class="navbar">
+    <div class="nav-content">
+      <div class="nav-logo">SocialHub</div>
+      <div class="nav-icons">
+        <span class="material-icons nav-icon" onclick="window.location.href='feed.html'">home</span>
+        <span class="material-icons nav-icon" onclick="window.location.href='messages.html'">message</span>
+        <span class="material-icons nav-icon active" onclick="window.location.href='users.html'">people</span>
+        <span class="material-icons nav-icon" onclick="window.location.href='profile.html'">person</span>
+        <span class="material-icons nav-icon" id="logoutBtn">logout</span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="users-container">
+    <div class="users-header">
+      <h1 class="users-title">Discover People</h1>
+      <p class="helper-text">Find creators and connect with your community.</p>
+    </div>
+
+    <div class="search-container">
+      <input type="text" class="search-input" id="searchInput" placeholder="Search for users...">
+    </div>
+
+    <div id="usersGrid" class="users-grid">
+      <div class="loading">Loading users...</div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/users.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages - SocialHub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body class="app-page">
+  <nav class="navbar">
+    <div class="nav-content">
+      <div class="nav-logo">SocialHub</div>
+      <div class="nav-icons">
+        <span class="material-icons nav-icon" onclick="location.href='feed.html'">home</span>
+        <span class="material-icons nav-icon active" onclick="location.href='messages.html'">message</span>
+        <span class="material-icons nav-icon" onclick="location.href='users.html'">people</span>
+        <span class="material-icons nav-icon" onclick="location.href='profile.html'">account_circle</span>
+        <span class="material-icons nav-icon" id="logoutBtn">logout</span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="messages-container">
+    <div class="conversations-list" id="conversations"></div>
+
+    <div class="chat-area">
+      <div class="chat-header" id="chatHeader">Messages</div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="empty-state">Select a conversation to start chatting</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="messageInput" placeholder="Type a message..." onkeypress="handleKeyPress(event)">
+        <button class="btn" onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/messages.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - SocialHub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body class="app-page">
+  <nav class="navbar">
+    <div class="nav-content">
+      <div class="nav-logo">SocialHub</div>
+      <div class="nav-icons">
+        <span class="material-icons nav-icon" onclick="location.href='feed.html'">home</span>
+        <span class="material-icons nav-icon" onclick="location.href='messages.html'">message</span>
+        <span class="material-icons nav-icon" onclick="location.href='users.html'">people</span>
+        <span class="material-icons nav-icon active">account_circle</span>
+        <span class="material-icons nav-icon" id="logoutBtn">logout</span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="profile-container">
+    <div class="profile-shell">
+      <div class="profile-header-section">
+        <div class="profile-pic-container">
+          <img src="https://via.placeholder.com/150" class="profile-pic" id="profileAvatar" alt="Profile Avatar">
+        </div>
+
+        <div class="profile-info-section">
+          <div class="username-row">
+            <h2 id="profileName">Loading...</h2>
+            <button class="edit-btn" id="editProfileBtn">Edit Profile</button>
+          </div>
+          <div class="stats-row">
+            <span><strong id="postsCount">0</strong> posts</span>
+            <span><strong id="followersCount">0</strong> followers</span>
+            <span><strong id="followingCount">0</strong> following</span>
+          </div>
+          <div class="bio-section">
+            <div id="profileBio">Loading bio...</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="posts-tabs">
+        <div class="tab active" id="postsTab">
+          <span class="material-icons" style="vertical-align:middle; font-size:18px;">grid_on</span>
+          POSTS
+        </div>
+      </div>
+
+      <div class="grid-container" id="profileGrid"></div>
+    </div>
+  </div>
+
+  <div id="editProfileModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">Edit Profile</div>
+      <div class="modal-body">
+        <div style="text-align:center;">
+          <img id="editProfilePreview" src="" alt="Profile Preview" style="width:100px; height:100px; border-radius:50%; object-fit:cover; border:2px solid var(--border); display:none; margin:0 auto 10px;">
+          <div id="editProfilePlaceholder" style="width:100px; height:100px; border-radius:50%; background:#eef2fa; display:flex; align-items:center; justify-content:center; margin:0 auto 10px; border:2px solid var(--border);">
+            <span class="material-icons" style="font-size:40px; color:#94a2bf;">person</span>
+          </div>
+          <input class="file-input" type="file" id="editProfilePicture" accept="image/*">
+        </div>
+        <input type="text" id="editUsername" placeholder="Username">
+        <textarea id="editBio" rows="3" placeholder="Bio"></textarea>
+        <div class="inline-actions">
+          <button class="edit-btn" id="cancelEdit">Cancel</button>
+          <button class="btn" id="saveEdit">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+
+</html>
